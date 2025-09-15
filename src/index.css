@@ -1,0 +1,130 @@
+/* General Dashboard Styles */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #e0f7fa, #e1bee7);
+  margin: 0;
+  padding: 0;
+}
+
+.dashboard {
+  max-width: 900px;
+  margin: 30px auto;
+  padding: 20px;
+  background-color: #ffffffdd;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* Headings */
+.dashboard h2 {
+  text-align: center;
+  color: #6a1b9a;
+}
+
+.dashboard h3 {
+  color: #fb8c00;
+  margin-bottom: 8px;
+}
+
+/* Video container */
+.video-container {
+  position: relative;
+  width: 640px;
+  height: 480px;
+  margin: 0 auto;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+  background-color: black;
+}
+
+.overlay-canvas {
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+/* Controls */
+.controls {
+  text-align: center;
+  margin-top: 15px;
+}
+
+.controls button {
+  background: linear-gradient(90deg, #7b1fa2, #ab47bc);
+  border: none;
+  color: white;
+  padding: 12px 25px;
+  margin: 5px;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.controls button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+}
+
+/* Activity display */
+.activity {
+  text-align: center;
+  font-size: 18px;
+  margin-top: 10px;
+  color: #424242;
+}
+
+/* Recorded video */
+.recorded-video {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.recorded-video video {
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+/* Logs */
+.logs {
+  margin-top: 20px;
+  max-height: 200px;
+  overflow-y: auto;
+  padding: 10px;
+  background-color: #f3e5f5;
+  border-radius: 12px;
+  box-shadow: inset 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.logs ul {
+  list-style: none;
+  padding-left: 0;
+  margin: 0;
+}
+
+.logs li {
+  padding: 4px 0;
+  font-size: 14px;
+  color: #424242;
+}
+
+/* Proctoring report */
+.proctoring-report {
+  margin-top: 20px;
+  background-color: #fff3e0;
+  padding: 15px 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.proctoring-report ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.proctoring-report li {
+  padding: 2px 0;
+}
+
+/* Mobile detection & head movement highlights on canvas (optional) */
